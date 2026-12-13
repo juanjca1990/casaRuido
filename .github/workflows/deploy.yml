@@ -34,5 +34,5 @@ jobs:
         with:
           path: './src'
 
-      - name: Publicar en GitHub Pages
+      - name: Publicar en GitHub Page
         uses: actions/deploy-pages@v4

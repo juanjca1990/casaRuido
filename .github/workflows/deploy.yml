@@ -32,7 +32,7 @@ jobs:
       - name: Subir carpeta dist
         uses: actions/upload-pages-artifact@v3
         with:
-          path: './src'
+          path: './dist'
 
       - name: Publicar en GitHub Page
         uses: actions/deploy-pages@v4
